@@ -1,0 +1,79 @@
+{
+  "assembly_version": 1,
+  "dataset_id": "ihHavRufo1",
+  "scientific_name": "Havinthus rufovarius",
+  "taxon_id": 2764183,
+  "busco_odb10_dataset_name": "hemiptera",
+  "busco_odb12_dataset_name": "hemiptera",
+  "ncbi_class": "Insecta",
+  "hic_motif": "GATC,GANTC,CTNAG,TTAA",
+  "mitochondrial_genetic_code_id": 5,
+  "mitohifi_reference_species": "Agriosphodrus dohrni",
+  "oatk_hmm_name": "insecta",
+  "augustus_dataset_name": "tiberius_model_cfg:insecta.yaml",
+  "genetic_code_id": 1,
+  "assembly_id": "6ee809ab-7743-4fb9-9113-b9965e889792",
+  "read_files": [
+    {
+      "name": "bpa-avid-pacbio-hifi-668738-m84118_261120_032106_s3",
+      "data_type": "PACBIO_SMRT",
+      "base_url": "https://downloads-qcif.bioplatforms.com/bpa/avid_staging/pacbio-hifi/BPAOPS-2279/20261120_AVID_BRF_m84118_261120_032106_s3/",
+      "single_end": [
+        {
+          "url": "https://data.bioplatforms.com/dataset/bpa-avid-pacbio-hifi-668738-m84118_261120_032106_s3/resource/e2c5dc90f4968b550f3adfa187b24123/download/668738_AVID_BRF_m84118_261120_032106_s3.hifi_reads.bam",
+          "md5sum": "e2c5dc90f4968b550f3adfa187b24123"
+        }
+      ]
+    },
+    {
+      "name": "bpa-avid-pacbio-hifi-668738-m84118_261106_002357_s2",
+      "data_type": "PACBIO_SMRT",
+      "base_url": "https://downloads-qcif.bioplatforms.com/bpa/avid_staging/pacbio-hifi/BPAOPS-2267/20261106_AVID_BRF_m84118_261106_002357_s2/",
+      "single_end": [
+        {
+          "url": "https://data.bioplatforms.com/dataset/bpa-avid-pacbio-hifi-668738-m84118_261106_002357_s2/resource/ec810a18118b390aa7f31180084f6dd1/download/668738_AVID_BRF_m84118_261106_002357_s2.hifi_reads.bam",
+          "md5sum": "ec810a18118b390aa7f31180084f6dd1"
+        }
+      ]
+    },
+    {
+      "name": "bpa-avid-pacbio-hifi-668738-m84118_261112_034036_s4",
+      "data_type": "PACBIO_SMRT",
+      "base_url": "https://downloads-qcif.bioplatforms.com/bpa/avid_staging/pacbio-hifi/BPAOPS-2268/20261112_AVID_BRF_m84118_261112_034036_s4/",
+      "single_end": [
+        {
+          "url": "https://data.bioplatforms.com/dataset/bpa-avid-pacbio-hifi-668738-m84118_261112_034036_s4/resource/dd8a02f532b19ee826d97362314d8f75/download/668738_AVID_BRF_m84118_261112_034036_s4.hifi_reads.bam",
+          "md5sum": "dd8a02f532b19ee826d97362314d8f75"
+        }
+      ]
+    },
+    {
+      "name": "bpa-avid-pacbio-hifi-668738-m84118_261112_055242_s1",
+      "data_type": "PACBIO_SMRT",
+      "base_url": "https://downloads-qcif.bioplatforms.com/bpa/avid_staging/pacbio-hifi/BPAOPS-2269/20261112_AVID_BRF_m84118_261112_055242_s1/",
+      "single_end": [
+        {
+          "url": "https://data.bioplatforms.com/dataset/bpa-avid-pacbio-hifi-668738-m84118_261112_055242_s1/resource/5ab6997d2a23376dc503c1f04551aec6/download/668738_AVID_BRF_m84118_261112_055242_s1.hifi_reads.bam",
+          "md5sum": "5ab6997d2a23376dc503c1f04551aec6"
+        }
+      ]
+    },
+    {
+      "name": "bpa-avid-illumina-shortread-668742-22l3mtlt1",
+      "data_type": "Hi-C",
+      "base_url": "https://downloads-qcif.bioplatforms.com/bpa/avid_staging/illumina-shortread/BPAOPS-2250/20261102_AVID_BRF_665229_22L3MTLT1/",
+      "r1": [
+        {
+          "url": "https://data.bioplatforms.com/dataset/bpa-avid-illumina-shortread-668742-22l3mtlt1/resource/79575c22080846b4896834649d4c45bd/download/668742_AVID_BRF_22L3MTLT1_AAGGCTTA-TGCCTCGA_S3_R1_001.fastq.gz",
+          "md5sum": "79575c22080846b4896834649d4c45bd"
+        }
+      ],
+      "r2": [
+        {
+          "url": "https://data.bioplatforms.com/dataset/bpa-avid-illumina-shortread-668742-22l3mtlt1/resource/6f63115ed26c09f3014b2cef92280bc8/download/668742_AVID_BRF_22L3MTLT1_AAGGCTTA-TGCCTCGA_S3_R2_001.fastq.gz",
+          "md5sum": "6f63115ed26c09f3014b2cef92280bc8"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+
+- id: ihHavRufo1
+  platform: illumina_hic
+  reads:
+    - ${PWD}/results/qc/reads/Hi-C/bpa-avid-illumina-shortread-668742-22l3mtlt1.cram
+- id: ihHavRufo1
+  platform: pacbio_hifi
+  reads:
+    - ${PWD}/results/qc/reads/PACBIO_SMRT/bpa-avid-pacbio-hifi-668738-m84118_261120_032106_s3.fastq.gz
+    - ${PWD}/results/qc/reads/PACBIO_SMRT/bpa-avid-pacbio-hifi-668738-m84118_261106_002357_s2.fastq.gz
+    - ${PWD}/results/qc/reads/PACBIO_SMRT/bpa-avid-pacbio-hifi-668738-m84118_261112_034036_s4.fastq.gz
+    - ${PWD}/results/qc/reads/PACBIO_SMRT/bpa-avid-pacbio-hifi-668738-m84118_261112_055242_s1.fastq.gz
